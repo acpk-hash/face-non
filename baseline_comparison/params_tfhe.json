@@ -1,0 +1,20 @@
+{
+  "k": 3,
+  "N": 512,
+  "decomp_level": 2,
+  "decomp_base_log": 10,
+  "w": 4,
+  "scale": 500,
+  "glwe_dim": 3,
+  "lwe_dim_after_ks": 783,
+  "pbs_N": 512,
+  "security_bits": 128,
+  "ggsw_bytes": 172019,
+  "glwe_bytes": 12386,
+  "score_bytes": 9315,
+  "inner_prod_ms": 0.101,
+  "ggsw_encrypt_ms": 6.244,
+  "glwe_encrypt_ms": 0.364,
+  "cm_speedup": 1.31,
+  "cm_pbs_per_batch_ms": 12.0
+}

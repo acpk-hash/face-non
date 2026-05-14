@@ -1,0 +1,100 @@
+{
+  "baseline_no_mask": {
+    "auc": 0.9932404444444444,
+    "best_accuracy": 0.9685,
+    "best_threshold": 0.37500000000000133,
+    "tar_at_far001": 0.8506666666666667,
+    "n_pairs": 6000,
+    "sigma": 0.0
+  },
+  "baseline_with_mask": {
+    "auc": 0.9914868888888889,
+    "best_accuracy": 0.9626666666666667,
+    "best_threshold": 0.3400000000000012,
+    "tar_at_far001": 0.803,
+    "n_pairs": 6000,
+    "sigma": 0.1
+  },
+  "finetuned_with_mask": {
+    "auc": 0.9867743333333333,
+    "best_accuracy": 0.9455,
+    "best_threshold": 0.5150000000000015,
+    "tar_at_far001": 0.4543333333333333,
+    "n_pairs": 6000,
+    "sigma": 0.1
+  },
+  "finetuned_no_mask": {
+    "auc": 0.988544388888889,
+    "best_accuracy": 0.9485,
+    "best_threshold": 0.5250000000000012,
+    "tar_at_far001": 0.41733333333333333,
+    "n_pairs": 6000,
+    "sigma": 0.0
+  },
+  "sigma_sweep": [
+    {
+      "auc": 0.9932404444444444,
+      "best_accuracy": 0.9685,
+      "best_threshold": 0.37500000000000133,
+      "tar_at_far001": 0.8506666666666667,
+      "n_pairs": 6000,
+      "sigma": 0.0
+    },
+    {
+      "auc": 0.9931594444444444,
+      "best_accuracy": 0.9688333333333333,
+      "best_threshold": 0.37500000000000133,
+      "tar_at_far001": 0.8536666666666667,
+      "n_pairs": 6000,
+      "sigma": 0.02
+    },
+    {
+      "auc": 0.9927624444444444,
+      "best_accuracy": 0.9685,
+      "best_threshold": 0.3650000000000011,
+      "tar_at_far001": 0.8273333333333334,
+      "n_pairs": 6000,
+      "sigma": 0.05
+    },
+    {
+      "auc": 0.9923866666666666,
+      "best_accuracy": 0.966,
+      "best_threshold": 0.3650000000000011,
+      "tar_at_far001": 0.809,
+      "n_pairs": 6000,
+      "sigma": 0.08
+    },
+    {
+      "auc": 0.9916347777777776,
+      "best_accuracy": 0.9645,
+      "best_threshold": 0.3550000000000013,
+      "tar_at_far001": 0.8236666666666667,
+      "n_pairs": 6000,
+      "sigma": 0.1
+    },
+    {
+      "auc": 0.9889294444444444,
+      "best_accuracy": 0.9565,
+      "best_threshold": 0.3450000000000011,
+      "tar_at_far001": 0.6166666666666667,
+      "n_pairs": 6000,
+      "sigma": 0.15
+    },
+    {
+      "auc": 0.9815174444444444,
+      "best_accuracy": 0.9381666666666667,
+      "best_threshold": 0.3500000000000012,
+      "tar_at_far001": 0.6973333333333334,
+      "n_pairs": 6000,
+      "sigma": 0.2
+    },
+    {
+      "auc": 0.9308467777777778,
+      "best_accuracy": 0.866,
+      "best_threshold": 0.3300000000000012,
+      "tar_at_far001": 0.07033333333333333,
+      "n_pairs": 6000,
+      "sigma": 0.3
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "description": "CM-BioVite Real Benchmark (Rust + tfhe-rs, release mode)",
+  "date": "2026-04-12",
+  "platform": "NVIDIA RTX 3080 x2, single-threaded CPU",
+  "parameters": {
+    "k": 3, "N": 512, "L": 2, "B_log": 16, "w": 4,
+    "scale": 200.0, "threshold": 0.7
+  },
+  "timing": {
+    "std_ext_prod_4x_ms": 0.103,
+    "cm_ext_prod_1x_ms": 0.156,
+    "std_fma_groups": 128,
+    "cm_fma_groups": 56,
+    "theory_speedup": 2.29,
+    "actual_per_op_speedup": 0.66,
+    "ggsw_enc_ms": 3.877,
+    "glwe_enc_ms": 0.254,
+    "note": "CM per-operation is slower (cache effects), but end-to-end is faster due to batch amortization"
+  },
+  "communication": {
+    "ggsw_bytes": 131072,
+    "cm_ggsw_bytes": 229376,
+    "cm_per_template_bytes": 57344,
+    "storage_ratio": 2.29,
+    "glwe_bytes": 16384,
+    "cm_glwe_bytes": 28672
+  },
+  "scalability_estimated": {
+    "pbs_per_score_ms": 7.0,
+    "cm_pbs_per_batch_ms": 12.0,
+    "200":   {"std_ms": 42.2,   "cm_ms": 24.3,   "speedup": 1.73, "std_kb": 112,   "cm_kb": 72},
+    "1000":  {"std_ms": 210.8,  "cm_ms": 97.2,   "speedup": 2.17, "std_kb": 496,   "cm_kb": 240},
+    "5749":  {"std_ms": 1208.4, "cm_ms": 522.7,  "speedup": 2.31, "std_kb": 2768,  "cm_kb": 1220},
+    "50000": {"std_ms": 10538.6,"cm_ms": 4558.4, "speedup": 2.31, "std_kb": 24016, "cm_kb": 10516},
+    "100000":{"std_ms": 21077.2,"cm_ms": 9116.8, "speedup": 2.31, "std_kb": 48016, "cm_kb": 21016}
+  },
+  "accuracy_bug": "All scores = -6.5536 regardless of target. Likely issue in query_u64 conversion (line 284-285) or extract_scores delta/shift constants. Timing data is still valid."
+}

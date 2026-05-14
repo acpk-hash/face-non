@@ -1,0 +1,27 @@
+{
+  "description": "Partial results (baseline only, fine-tuned pending)",
+  "date": "2026-04-12",
+  "lfw_pairs": 6000,
+  "baseline_no_mask": {
+    "auc": 0.9932,
+    "best_accuracy": 0.9685,
+    "sigma": 0.0,
+    "note": "VGGFace2 pretrained, no masking"
+  },
+  "baseline_with_mask": {
+    "auc": 0.9912,
+    "best_accuracy": 0.9633,
+    "sigma": 0.1,
+    "note": "VGGFace2 pretrained, Gaussian mask sigma=0.1 at inference"
+  },
+  "key_finding": "Masking with sigma=0.1 reduces accuracy by only 0.52% (96.85% -> 96.33%), AUC drops 0.002 (0.9932 -> 0.9912). Privacy-aware masking is practically free in terms of recognition performance.",
+  "training_info": {
+    "epochs": 15,
+    "best_loss": 0.0157,
+    "triplet_margin": 0.3,
+    "lr": 5e-5,
+    "trainable_pct": 9.0,
+    "identities": 1680,
+    "images": 9164
+  }
+}

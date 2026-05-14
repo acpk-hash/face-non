@@ -1,0 +1,15 @@
+[package]
+name = "packedface-bench"
+version = "0.1.0"
+edition = "2021"
+description = "Benchmark for PackedFace CM-GGSW face matching"
+
+[[bin]]
+name = "packedface-bench"
+path = "src/main.rs"
+
+[dependencies]
+packedface-core = { path = "../packedface-core" }
+rand = "0.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

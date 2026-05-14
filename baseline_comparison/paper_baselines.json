@@ -1,0 +1,62 @@
+{
+  "description": "Baseline performance numbers from published papers (no local reproduction)",
+  "IDFace": {
+    "paper": "Sunpill Kim et al., IDFace: Identity-Friendly yet Privacy-Preserving Face Recognition, IJCB 2023",
+    "repo": "Not publicly available",
+    "scheme": "Paillier + CKKS (HEaaN)",
+    "feature_dim": 512,
+    "platform": "Intel i7-11700K, 3.60 GHz, 8 cores",
+    "results": {
+      "1M_beta63":  {"n_db": 1000000, "total_ms": 126,  "storage_GB": 4.1, "accuracy_lfw": 99.82},
+      "1M_beta341": {"n_db": 1000000, "total_ms": 753,  "storage_GB": 6.6, "accuracy_lfw": 99.82}
+    },
+    "note": "Fastest for large DBs but delegates threshold to plaintext (no result privacy)"
+  },
+  "Grote": {
+    "paper": "Drozdowski et al., Grote: Group Testing for Privacy-Preserving Face Identification, ACM CODASPY 2023",
+    "repo": "Not publicly available",
+    "scheme": "CKKS (fully homomorphic, depth-11 sign polynomial)",
+    "feature_dim": 512,
+    "platform": "Intel Xeon Platinum 8358, 64 CPUs, 64 GB RAM",
+    "results": {
+      "1M": {"n_db": 1000000, "total_s": 9.23, "note": "Fully encrypted exhaustive search"},
+      "16K": {"n_db": 16384, "total_s": 3.4, "note": "Sign polynomial dominant cost"}
+    },
+    "note": "Reduces comparisons from K to 2*sqrt(K) via group testing"
+  },
+  "PANTHER": {
+    "paper": "Li et al., PANTHER: Private Approximate Nearest Neighbour Search, ACM CCS 2025",
+    "repo": "https://github.com/AntCPLab/OpenPanther",
+    "scheme": "PIR + Secret Sharing + Garbled Circuits + HE",
+    "feature_dim": 512,
+    "platform": "Not specified",
+    "results": {
+      "10M": {"n_db": 10000000, "total_s": 18, "comm_MB": 284},
+      "1M":  {"n_db": 1000000,  "total_s": 2.8, "comm_MB": 2150}
+    },
+    "note": "General-purpose private vector search. Complex dependencies (Bazel, SPU, emp-sh2pc)"
+  },
+  "CryptoFace": {
+    "paper": "Ao & Boddeti, CryptoFace: End-to-End Encrypted Face Recognition, CVPR 2025",
+    "repo": "https://github.com/human-analysis/CryptoFace",
+    "scheme": "CKKS (modified Microsoft SEAL 3.6.6)",
+    "feature_dim": 512,
+    "platform": "CPU, 269-277 GB RAM",
+    "results": {
+      "end_to_end": {"total_s": 1364, "note": "Includes encrypted CNN inference, not just matching"}
+    },
+    "note": "Only system doing end-to-end encrypted face recognition (CNN under FHE)"
+  },
+  "HyDia": {
+    "paper": "Martin et al., HyDia: Hybrid Diagonal Matrix Encoding, PoPETs 2025",
+    "repo": "https://github.com/nd-dsp-lab/HyDia",
+    "scheme": "CKKS (OpenFHE v1.2.3)",
+    "feature_dim": 512,
+    "platform": "Docker-based, OpenFHE",
+    "results": {
+      "speedup_vs_grote": "5.2x to 227.4x faster depending on bandwidth",
+      "f1_score": 0.9968,
+      "note": "Docker build available, tested with d=512"
+    }
+  }
+}

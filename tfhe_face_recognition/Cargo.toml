@@ -1,0 +1,7 @@
+[workspace]
+members = ["packedface-core", "packedface-bench"]
+resolver = "2"
+
+[profile.release]
+opt-level = 3
+lto = "fat"

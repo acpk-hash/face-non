@@ -1,0 +1,12 @@
+{
+  "no_mask": {
+    "ms_per_image": 18.46807911282494,
+    "n_images": 98
+  },
+  "sigma_0.1": {
+    "ms_per_image": 22.79711986074642,
+    "n_images": 98
+  },
+  "mask_overhead_ms": 4.3290407479214785,
+  "mask_overhead_pct": 23.440666035024872
+}

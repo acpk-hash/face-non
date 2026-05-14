@@ -1,0 +1,55 @@
+{
+  "title": "Table 1: CM-GGSW External Product Timing (k=3, N=512, L=2, B=2^16)",
+  "columns": [
+    "w",
+    "FMA groups (std)",
+    "FMA groups (CM)",
+    "Std time (ms)",
+    "CM time (ms)",
+    "Theory speedup",
+    "Actual speedup",
+    "CM saving (%)"
+  ],
+  "rows": [
+    {
+      "w": 2,
+      "std_fma": 64,
+      "cm_fma": 40,
+      "std_ms": 0.051,
+      "cm_ms": 0.111,
+      "theory_speedup": 1.6,
+      "actual_speedup": 0.46,
+      "saving_pct": -116.4
+    },
+    {
+      "w": 4,
+      "std_fma": 128,
+      "cm_fma": 56,
+      "std_ms": 0.103,
+      "cm_ms": 0.156,
+      "theory_speedup": 2.29,
+      "actual_speedup": 0.66,
+      "saving_pct": -51.5
+    },
+    {
+      "w": 6,
+      "std_fma": 192,
+      "cm_fma": 72,
+      "std_ms": 0.154,
+      "cm_ms": 0.201,
+      "theory_speedup": 2.67,
+      "actual_speedup": 0.77,
+      "saving_pct": -29.8
+    },
+    {
+      "w": 8,
+      "std_fma": 256,
+      "cm_fma": 88,
+      "std_ms": 0.206,
+      "cm_ms": 0.245,
+      "theory_speedup": 2.91,
+      "actual_speedup": 0.84,
+      "saving_pct": -19.0
+    }
+  ]
+}

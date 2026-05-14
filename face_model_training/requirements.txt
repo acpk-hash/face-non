@@ -1,0 +1,7 @@
+torch>=1.9
+torchvision>=0.10
+facenet-pytorch>=2.5
+scikit-learn>=1.0
+opencv-python>=4.5
+numpy>=1.20
+Pillow>=8.0

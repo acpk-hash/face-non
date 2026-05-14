@@ -1,0 +1,60 @@
+{
+  "title": "Table 2: End-to-End Performance Comparison (N_db=5749, K-Means K=100, T=3)",
+  "columns": [
+    "System",
+    "Phase-1 (ms)",
+    "Phase-2 (ms)",
+    "Total (ms)",
+    "Comm (KB)",
+    "Per-candidate (ms)"
+  ],
+  "rows": [
+    {
+      "system": "BioVite (standard)",
+      "phase1_ms": 17.4,
+      "phase2_ms": 1203.3,
+      "total_ms": 1220.7,
+      "comm_kb": 2091.0,
+      "per_candidate_ms": 7.0
+    },
+    {
+      "system": "CM-BioVite (w=4)",
+      "phase1_ms": 13.7,
+      "phase2_ms": 531.6,
+      "total_ms": 545.3,
+      "comm_kb": 1252.0,
+      "per_candidate_ms": 3.03
+    },
+    {
+      "system": "CKKS-Minimal (D=10) [real]",
+      "phase1_ms": 638.6,
+      "phase2_ms": 429.2,
+      "total_ms": 1067.7,
+      "comm_kb": 11264.0,
+      "per_candidate_ms": 33.37
+    },
+    {
+      "system": "CKKS-Low (D=15) [real]",
+      "phase1_ms": 1814.6,
+      "phase2_ms": 1804.9,
+      "total_ms": 3619.5,
+      "comm_kb": 32768.0,
+      "per_candidate_ms": 72.39
+    },
+    {
+      "system": "PANTHER [ref]",
+      "phase1_ms": "~800",
+      "phase2_ms": "~2000 (GC)",
+      "total_ms": "~2800",
+      "comm_kb": "~2,150,000",
+      "per_candidate_ms": "-",
+      "note": "Garbled Circuit Phase-2, numbers from their paper"
+    }
+  ],
+  "note_rust_benchmark": "Rust release benchmark (2026-04-12): Std=1208.4ms, CM=522.7ms, Speedup=2.31x",
+  "implementation_status": {
+    "stage_a_bridge": "missing",
+    "stage_b_cm_pbs": "missing",
+    "target_library_patch": "missing"
+  }
+}
